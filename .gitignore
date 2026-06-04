@@ -1,0 +1,10 @@
+build/bin
+node_modules
+frontend/dist
+.docs
+
+# ビルド生成物（ルートに go build で出る exe 等）
+*.exe
+
+# Wails が再生成するフロントのハッシュファイル
+frontend/package.json.md5

@@ -1,0 +1,99 @@
+:root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --border: #d4d9df;
+    --text: #1f2933;
+    --muted: #6b7785;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --ok: #157347;
+    --error: #b02a37;
+    --danger: #c0392b;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif;
+    font-size: 15px;
+}
+
+#App { height: 100vh; display: flex; flex-direction: column; }
+
+/* ヘッダー */
+.topbar {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 16px; background: #1f2933; color: #fff;
+}
+.topbar .title { font-weight: 700; font-size: 17px; margin-right: auto; }
+.conn-dot { width: 11px; height: 11px; border-radius: 50%; }
+.conn-dot.on { background: #34d399; }
+.conn-dot.off { background: #f87171; }
+.conn-text { font-size: 13px; }
+.lang-select {
+    margin-left: 12px; padding: 4px 8px; border-radius: 6px;
+    border: 1px solid #3b4754; background: #2b3543; color: #fff; font-size: 13px;
+}
+
+/* タブ */
+.tabs { display: flex; gap: 2px; background: #e6eaee; padding: 6px 10px 0; flex-wrap: wrap; }
+.tab {
+    border: none; background: #d9dee4; color: var(--text);
+    padding: 9px 16px; cursor: pointer; border-radius: 6px 6px 0 0; font-size: 14px;
+}
+.tab:hover { background: #cdd3da; }
+.tab.active { background: var(--panel); font-weight: 700; }
+
+/* パネル */
+.panel { flex: 1; overflow-y: auto; padding: 18px 22px; background: var(--panel); }
+.tab-content { max-width: 720px; }
+.tab-content h2 { margin-top: 0; }
+.tab-content h3 { margin: 22px 0 8px; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+
+/* フォーム */
+.field { display: flex; flex-direction: column; gap: 3px; margin: 10px 0; }
+.field-label { font-weight: 600; font-size: 13px; }
+.field-hint { color: var(--muted); font-size: 12px; }
+.input {
+    padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px;
+    font-size: 14px; background: #fff; color: var(--text); width: 100%; font-family: inherit;
+}
+.input:focus { outline: none; border-color: var(--accent); }
+.row { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+.checkbox { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.interval-input { width: 80px; }
+
+/* ボタン */
+.btn {
+    margin-top: 8px; padding: 9px 18px; border: none; border-radius: 6px;
+    background: var(--accent); color: #fff; font-size: 14px; cursor: pointer;
+}
+.btn:hover { background: var(--accent-hover); }
+.btn:disabled { background: #9aa5b1; cursor: not-allowed; }
+.btn.danger { background: var(--danger); }
+.btn-grid { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+/* 状態表示 */
+.status {
+    margin: 12px 0; padding: 10px 12px; border-radius: 6px;
+    white-space: pre-wrap; font-family: inherit; font-size: 13px;
+}
+.status-ok { background: #e6f4ea; color: var(--ok); border: 1px solid #b7e0c4; }
+.status-error { background: #fdeaec; color: var(--error); border: 1px solid #f3c2c7; }
+.status-info { background: #eef2f7; color: var(--text); border: 1px solid var(--border); }
+
+/* テーブル */
+table { border-collapse: collapse; margin-top: 12px; width: 100%; }
+.kv th, .kv td, .values th, .values td {
+    border: 1px solid var(--border); padding: 7px 10px; text-align: left; font-size: 14px;
+}
+.kv th { background: #f0f3f6; width: 200px; }
+.values th { background: #f0f3f6; }
+
+/* ヘルスカード */
+.health-card { margin: 12px 0; padding: 14px; border-radius: 8px; font-weight: 700; font-size: 16px; }
+.health-card.on { background: #e6f4ea; color: var(--ok); }
+.health-card.off { background: #fdeaec; color: var(--error); }

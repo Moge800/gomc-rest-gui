@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "gomc-rest-gui",
+  "outputfilename": "gomc-rest-gui",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Moge800",
+    "email": "6390829+Moge800@users.noreply.github.com"
+  }
+}
