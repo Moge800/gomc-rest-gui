@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Wails](https://img.shields.io/badge/Wails-v2-red)](https://wails.io)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#前提)
 
 三菱 PLC（MC プロトコル 3E/4E）向け REST ゲートウェイ [gomc-rest](https://github.com/Moge800/gomc-rest) の
 **簡易デバッグ用 GUI** です。curl やブラウザの代わりに、簡単な画面から gomc-rest の各

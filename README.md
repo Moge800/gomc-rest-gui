@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Wails](https://img.shields.io/badge/Wails-v2-red)](https://wails.io)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#requirements)
 
 A **lightweight debugging GUI** for [gomc-rest](https://github.com/Moge800/gomc-rest) — a REST API
 gateway for Mitsubishi PLCs (MC Protocol 3E/4E). It lets you exercise gomc-rest's endpoints from a
