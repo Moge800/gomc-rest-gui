@@ -2,6 +2,13 @@
 
 [日本語 README](README_jp.md)
 
+[![Release](https://img.shields.io/github/v/release/Moge800/gomc-rest-gui)](https://github.com/Moge800/gomc-rest-gui/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/Moge800/gomc-rest-gui/ci.yml?branch=main&label=CI)](https://github.com/Moge800/gomc-rest-gui/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
+[![Wails](https://img.shields.io/badge/Wails-v2-red)](https://wails.io)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#requirements)
+
 A **lightweight debugging GUI** for [gomc-rest](https://github.com/Moge800/gomc-rest) — a REST API
 gateway for Mitsubishi PLCs (MC Protocol 3E/4E). It lets you exercise gomc-rest's endpoints from a
 simple screen instead of curl/browser. The GUI is a **standalone HTTP client**; it does **not**
